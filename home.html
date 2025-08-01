@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>O.S.A Digital Marketing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Lottie Player -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #111;
+    }
+
+    .section p {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 50px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h4 {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #222;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .cta button {
+      padding: 14px 32px;
+      font-size: 1rem;
+      background: #ff004c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .cta button:hover {
+      background: #d8003e;
+    }
+
+    @media (max-width: 500px) {
+      .section h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="section" id="digital-marketing">
+    <h2 data-aos="fade-up">Grow Your Brand with Our Digital Marketing Expertise</h2>
+    <p data-aos="fade-up" data-aos-delay="100">We help you reach the right people at the right time with the perfect strategy.</p>
+
+    <div class="service-grid">
+
+      <div class="card" data-aos="fade-up">
+        <lottie-player src="https://assets7.lottiefiles.com/packages/lf20_ksynzcsn.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>SEO Optimization</h4>
+        <p>Rank higher on search engines and get organic traffic with advanced SEO techniques.</p>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_tno6cg2w.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>Social Media Marketing</h4>
+        <p>Build your brand presence on Facebook, Instagram, TikTok, and more.</p>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="200">
+        <lottie-player src="https://assets4.lottiefiles.com/private_files/lf30_tkaufg5v.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>Paid Advertising</h4>
+        <p>Reach targeted audiences instantly with high-performance ads on Google and Meta.</p>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="300">
+        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_e3iqphse.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>Email Campaigns</h4>
+        <p>Engage your audience with powerful, well-designed email newsletters and automations.</p>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="400">
+        <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_bhw1ul4g.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>E-Commerce Marketing</h4>
+        <p>Boost online store sales with product ads, landing pages, and promotions.</p>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="500">
+        <lottie-player src="https://assets6.lottiefiles.com/packages/lf20_mznpjq.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+        <h4>Content Marketing</h4>
+        <p>Create blog posts, articles, and content that builds trust and attracts customers.</p>
+      </div>
+
+    </div>
+
+    <div class="cta" data-aos="zoom-in" data-aos-delay="600">
+      <button>Start Your Digital Growth Journey</button>
+    </div>
+  </section>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
